@@ -82,7 +82,7 @@ Flutterは、Googleが開発したオープンソースのUIツールキット�
 
           // 説明
           Card(
-            color: Colors.blue.shade50,
+            // color: Colors.blue.shade50,
             child: const Padding(
               padding: EdgeInsets.all(16.0),
               child: Column(
